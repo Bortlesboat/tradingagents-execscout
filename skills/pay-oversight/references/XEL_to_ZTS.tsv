@@ -1,0 +1,11 @@
+# ExecScout · https://execscout.org/data · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · matched, recalculated and grouped
+# Members 2026-11-27 | pay checked 2026-12-29 | elections checked 2026-12-29 | roles 2026-12-28
+symbol	company	meeting	pay_pct	pay_for	pay_against	pay_abstain	chair	filed_name	chair_pct	chair_for	chair_against	chair_withheld	chair_abstain	chair_minus_pay_pp	role_symbol	role_link	filing
+XEL	Xcel Energy	2026-05-20	90.48	463774474	48813045	2233719	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	https://www.sec.gov/Archives/edgar/data/72903/000007290326000097/xel-20260520.htm
+XOM	ExxonMobil	2026-05-27	92.88	2906869914	222967504	27391137	Angela F. Braly	Angela F. Braly	96.22	3024079431	118776963	NA	14376475	3.34	XOM	https://execscout.org/exxonmobil/people/angela-braly	https://www.sec.gov/Archives/edgar/data/34088/000003408826000078/xom-20260527.htm
+XYL	Xylem	2026-05-14	87.84	176623615	24442685	260494	Mark D. Morelli	Mark D. Morelli	97.60	196379145	4828044	NA	119605	9.76	XYL	https://execscout.org/xylem/board#mark-d-morelli	https://www.sec.gov/Archives/edgar/data/1524472/000152447226000091/xyl-20260514.htm
+XYZ	Block	2026-06-16	97.84	974750909	21495833	243162	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	https://www.sec.gov/Archives/edgar/data/1512673/000119312526275869/d55271d8k.htm
+YUM	Yum! Brands	2026-05-14	95.84	212220747	9209495	684673	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	https://www.sec.gov/Archives/edgar/data/1041061/000104106126000128/yum-20260514.htm
+ZBH	Zimmer Biomet	2026-05-22	95.02	160066066	8386847	273703	Syed Jafry	Syed Jafry	98.43	165972307	2648596	NA	105713	3.41	ZBH	https://execscout.org/zimmer-biomet/board#syed-jafry	https://www.sec.gov/Archives/edgar/data/1136869/000119312526242207/zbh-20260522.htm
+ZBRA	Zebra Technologies	2026-05-19	93.25	37250605	2694957	68160	Janice M. Roberts	Janice M. Roberts	91.77	36701247	3292139	NA	20336	-1.49	ZBRA	https://execscout.org/zebra-technologies/board#janice-m-roberts	https://www.sec.gov/Archives/edgar/data/877212/000162828026038066/zbra-20260519.htm
+ZTS	Zoetis	2026-05-20	85.57	306328992	51638692	602529	Frank A. D'Amelio	Frank A. D'Amelio	93.34	334228663	23843344	NA	498206	7.77	ZTS	https://execscout.org/people/frank-a-d-amelio	https://www.sec.gov/Archives/edgar/data/1555280/000155528026000029/zts-20260520.htm
